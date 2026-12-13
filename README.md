@@ -1,145 +1,78 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="WeilBrainn Banner" width="100%" />
-</div>
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="WeilBrainn: Egor, Fullstack & DevOps Engineer" />
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1400&color=109A8C&center=true&vCenter=true&width=640&height=36&lines=Building+web+apps+with+Nuxt+and+TypeScript;Writing+network+tooling+in+Go;Running+Linux+servers+over+SSH;Shipping+through+GitHub+Actions" alt="Building web apps with Nuxt and TypeScript. Writing network tooling in Go. Running Linux servers over SSH. Shipping through GitHub Actions." />
+</p>
 
-<div align="center">
-  <a href="https://github.com/WeilBrainn">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=680&height=40&lines=Building+VPN+%26+network+tunneling+tools+in+Go;Exploring+systems+programming+in+C+%26+Linux;Crafting+clean+web+apps+with+Vue+%26+TypeScript;Focused+on+networking%2C+automation+%26+security" alt="Typing SVG" />
-  </a>
-</div>
+## About me
 
-<div align="center">
-  <a href="https://github.com/WeilBrainn?tab=followers">
-    <img src="https://img.shields.io/github/followers/WeilBrainn?style=for-the-badge&color=38bdf8&labelColor=0f172a" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/WeilBrainn?tab=repositories">
-    <img src="https://img.shields.io/github/stars/WeilBrainn?affiliations=OWNER&style=for-the-badge&color=818cf8&labelColor=0f172a" alt="GitHub Stars" />
-  </a>
-  <a href="https://komarev.com/ghpvc/?username=WeilBrainn">
-    <img src="https://komarev.com/ghpvc/?username=WeilBrainn&style=for-the-badge&color=c084fc&label=PROFILE+VIEWS" alt="Profile Views" />
-  </a>
-</div>
+Hi, I'm Egor. I build web apps with **Nuxt and TypeScript**, write backend services and network tools in **Go**, and run the **Linux servers** they live on.
 
----
+Networking and security interest me most. My main project right now is [Portline](https://github.com/WeilBrainn/Portline), a desktop app that sets up and manages VPN servers over SSH, with its own experimental tunnel engine.
 
-### `>_` About Me
+## Tech stack
 
-```yaml
-name: Egor
-handle: "@WeilBrainn"
-focus:
-  - Network Tunneling & VPN Infrastructure (Go, TLS 1.3, SSH, Linux VPS)
-  - Systems Programming & Low-Level Fundamentals (C, CMake)
-  - Web & Information Security Tooling (Vue, TypeScript)
-currently_building: Portline — self-hosted VPS VPN & custom Go tunnel utility
-```
+**Frontend**
 
----
+<p><img src="https://skillicons.dev/icons?i=nuxtjs,vue,ts,js,html,css,sass" height="44" alt="Nuxt, Vue 3, TypeScript, JavaScript, HTML, CSS, SCSS" /></p>
 
-### `</>` Tech Stack
+**Backend**
 
-<div align="center">
+<p><img src="https://skillicons.dev/icons?i=go,nodejs,c,kotlin" height="44" alt="Go, Node.js, C, Kotlin" /></p>
 
-#### Languages & Core
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+Mostly Go and Node.js, with some C and Kotlin.
 
-#### Web, Systems & Tooling
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Bash](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**DevOps / Tools**
 
-</div>
+<p><img src="https://skillicons.dev/icons?i=linux,docker,nginx,githubactions,prometheus,grafana,elasticsearch,bash,git" height="44" alt="Linux, Docker, Nginx, GitHub Actions, Prometheus, Grafana, Elasticsearch, Bash, Git" /></p>
 
----
+- **Servers:** VPS administration over SSH, systemd services, Bash and PowerShell automation
+- **Networking:** tunneling, routing and NAT, iptables, TLS
+- **Delivery:** container builds, reverse proxying, CI/CD pipelines, Vercel deployments
+- **Observability and security:** metrics, dashboards, log search, server hardening
 
-### Featured Projects
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/WeilBrainn/Portline"><img src="./assets/portline.svg" width="100%" alt="Encrypted tunnel between a client and a Linux VPS" /></a>
       <h3><a href="https://github.com/WeilBrainn/Portline">Portline</a></h3>
-      <p>
-        Desktop utility &amp; custom tunnel engine for deploying and managing VPN infrastructure on a Linux VPS over SSH (custom TLS 1.3 tunnel in Go, Xray / VLESS + REALITY, Hysteria 2).
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS" />
-        <img src="https://img.shields.io/badge/Linux_VPS-0F172A?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
-      </p>
+      <p>Deploys and manages VPN infrastructure on a Linux VPS over SSH, from a desktop app.</p>
+      <ul>
+        <li>Custom tunnel engine in Go over TLS 1.3 (experimental)</li>
+        <li>Installs Xray (VLESS + REALITY) and Hysteria 2</li>
+        <li>Windows app, Android client and Linux gateway</li>
+      </ul>
+      <p><code>Go</code> <code>Kotlin</code> <code>JavaScript</code> <code>Linux</code></p>
+      <p><a href="https://github.com/WeilBrainn/Portline"><b>Source code</b></a></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://information-security-ashen.vercel.app"><img src="./assets/information-security.svg" width="100%" alt="Caesar cipher shifting the alphabet by three letters" /></a>
       <h3><a href="https://github.com/WeilBrainn/information-security">information-security</a></h3>
-      <p>
-        Interactive web application focused on information security concepts, built with Vue 3 and TypeScript and deployed on Vercel.
-      </p>
-      <p>
-        <a href="https://information-security-ashen.vercel.app"><strong>Live Demo ↗</strong></a>
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TS" />
-        <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SCSS" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/WeilBrainn/RGU-labs">RGU-labs</a></h3>
-      <p>
-        Collection of university systems programming and algorithms laboratory projects implemented in C.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/WeilBrainn/module_labs">module_labs</a></h3>
-      <p>
-        Modular C programming assignments and CMake build configurations.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-        <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
-      </p>
+      <p>Interactive cryptography labs that run in the browser and show each algorithm at work.</p>
+      <ul>
+        <li>Caesar cipher and the Blum Blum Shub generator</li>
+        <li>DES with avalanche-effect analysis</li>
+        <li>ElGamal encryption with timing measurements</li>
+      </ul>
+      <p><code>Nuxt</code> <code>Vue</code> <code>TypeScript</code> <code>SCSS</code></p>
+      <p><a href="https://information-security-ashen.vercel.app"><b>Live demo</b></a> (in Russian) &nbsp;·&nbsp; <a href="https://github.com/WeilBrainn/information-security"><b>Source code</b></a></p>
     </td>
   </tr>
 </table>
 
----
+**Also in C:** [RGU-labs](https://github.com/WeilBrainn/RGU-labs), systems programming and algorithms coursework, and [module_labs](https://github.com/WeilBrainn/module_labs), modular assignments built with CMake.
 
-### GitHub Analytics & Activity
+## GitHub activity
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=WeilBrainn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" alt="WeilBrainn GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WeilBrainn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WeilBrainn&theme=github_dark" width="99%" alt="Contribution graph for the last year" />
+</p>
 
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=WeilBrainn&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=C084FC&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WeilBrainn&theme=tokyonight" alt="WeilBrainn Contribution Activity Graph" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/footer.svg" alt="Footer Wave" width="100%" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=WeilBrainn&mode=weekly&background=0D1117&border=2E343B&stroke=2E343B&ring=4ADE80&fire=4ADE80&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=4ADE80&sideLabels=9DA7B3&dates=8B949E&border_radius=5" width="57%" alt="Total contributions and weekly streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WeilBrainn&layout=compact&langs_count=6&card_width=300&custom_title=Languages&bg_color=0D1117&border_color=2E343B&title_color=4ADE80&text_color=9DA7B3&border_radius=5" width="41%" alt="Most used languages" />
+</p>
