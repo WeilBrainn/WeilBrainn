@@ -135,7 +135,7 @@ currently_building: Portline — self-hosted VPS VPN & custom Go tunnel utility
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WeilBrainn&bg_color=0f172a&color=94a3b8&line=818cf8&point=38bdf8&area=true&area_color=38bdf8&hide_border=true" alt="Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WeilBrainn&theme=tokyonight" alt="WeilBrainn Contribution Activity Graph" width="100%" />
 </div>
 
 <br/>
